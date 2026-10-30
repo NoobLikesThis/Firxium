@@ -12,8 +12,8 @@
 - version manager
 - anticheat patcher
 - fflag & external keybinds
-- FULLBRIGHT (PAID)
-- spooky theme ooo (PAID CURRENTLY)
+- FULLBRIGHT 
+- spooky theme ooo 
 - bootstrapper support (bloxstrap, fishstrap, exploitstrap, roblox)
 ## OFFICIAL LINKS
 - https://brightxium.netlify.app/ -- community flags
